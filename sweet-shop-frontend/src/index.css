@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --primary: #1890ff; /* The blue from your screenshot */
+  --text-dark: #1f1f1f;
+  --text-light: #595959;
+  --font-heading: 'Playfair Display', serif; /* Fancy font */
+  --font-body: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: #f8f9fa;
+  color: var(--text-dark);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+button {
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+/* Smooth scrolling for "Start Shopping" button */
+html {
+  scroll-behavior: smooth;
+}
